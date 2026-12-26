@@ -14,7 +14,7 @@ Consul-proxy使用netty+consul实现服务注册发现，并提供了若干简�
 
 ## [Gitee](https://gitee.com/ffch/consul-proxy)
 ## [Github](https://github.com/ffch/consul-proxy)
-## [Get Started](https://www.pomit.cn/consul-proxy/)
+## [Get Started](https://www.airuntime.cn/consul-proxy/)
 
 ## 主要功能
 
@@ -33,7 +33,7 @@ Consul-proxy使用netty+consul实现服务注册发现，并提供了若干简�
 jar包已经上传到maven中央仓库。
 https://search.maven.org/search?q=consul-proxy ，groupId为cn.pomit。
 
-[使用文档地址](https://www.pomit.cn/consul-proxy)
+[使用文档地址](https://www.airuntime.cn/consul-proxy)
 
 ### maven依赖
 
@@ -158,7 +158,7 @@ public class ConsulApp {
 
 ```
 
-详细请查看[ConsulProxy的服务调用](https://www.pomit.cn/consul-proxy/#/?id=_25-%e6%9c%8d%e5%8a%a1%e5%8f%91%e7%8e%b0%ef%bc%88v20%ef%bc%89)。
+详细请查看[ConsulProxy的服务调用](https://www.airuntime.cn/consul-proxy/#/?id=_25-%e6%9c%8d%e5%8a%a1%e5%8f%91%e7%8e%b0%ef%bc%88v20%ef%bc%89)。
 
 ### 业务逻辑
 
@@ -211,19 +211,19 @@ public class ServiceApp {
 
 }
 ```
-详情请查看[ConsulProxy的initconfiguration](https://www.pomit.cn/consul-proxy/#/?id=_34-initconfiguration)
+详情请查看[ConsulProxy的initconfiguration](https://www.airuntime.cn/consul-proxy/#/?id=_34-initconfiguration)
 
 #### 启用Mybatis
 
 使用EnableMybatis注解放在启动类上，用来加载myabtis-proxy组件。myabtis-proxy是快速启动mybatis的一个组件。
 
-详情请查看[ConsulProxy的EnableMybatis](https://www.pomit.cn/consul-proxy/#/?id=_35-enablemybatis)
+详情请查看[ConsulProxy的EnableMybatis](https://www.airuntime.cn/consul-proxy/#/?id=_35-enablemybatis)
 
 #### 启用服务发现
 
 使用EnableDiscovery注解放在启动类上，用来支持注册到Consul的服务调用。使用ribbon做负载均衡。默认选择okhttp做http请求，同时内置httpclient并支持自定义http工具。
 
-详细请查看[ConsulProxy的服务调用](https://www.pomit.cn/consul-proxy/#/?id=_25-%e6%9c%8d%e5%8a%a1%e5%8f%91%e7%8e%b0%ef%bc%88v20%ef%bc%89)。
+详细请查看[ConsulProxy的服务调用](https://www.airuntime.cn/consul-proxy/#/?id=_25-%e6%9c%8d%e5%8a%a1%e5%8f%91%e7%8e%b0%ef%bc%88v20%ef%bc%89)。
 
 ## 性能测试
 调用demo项目中的hosts接口对cloud和netty进行对比
@@ -370,7 +370,7 @@ consul-proxy使用 Apache License 2.0 协议.
       
    作者博客：https://blog.csdn.net/feiyangtianyao
   
-  个人网站：https://www.pomit.cn
+  个人网站：https://www.airuntime.cn
  
    作者邮箱： fufeixiaoyu@163.com
 
